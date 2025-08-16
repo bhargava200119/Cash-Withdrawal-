@@ -1,0 +1,21 @@
+.denominations-list-item {
+  width: 48%;
+  margin-bottom: 12px;
+}
+
+.denomination-button {
+  background-color: #382f5a;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  color: #c4c4c4;
+  cursor: pointer;
+  outline: none;
+}
+
+.denomination-button:hover {
+  background-color: #7c3aed;
+  color: white;
+}
